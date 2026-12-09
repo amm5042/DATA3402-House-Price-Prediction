@@ -1,0 +1,10 @@
+train.csv
+test.csv
+sample_submission.csv
+submission.csv
+data_description.txt
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
